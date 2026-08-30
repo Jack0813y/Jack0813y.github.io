@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[18535,["/_next/static/chunks/0wr2zw4e7kn0l.js","/_next/static/chunks/17f2ht9wo-phb.js","/_next/static/chunks/05s6jbdfhkg0y.js","/_next/static/chunks/0oiuf2jg_cvft.js"],""]
+3:I[62574,["/_next/static/chunks/0wr2zw4e7kn0l.js","/_next/static/chunks/17f2ht9wo-phb.js","/_next/static/chunks/05s6jbdfhkg0y.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"not-found","children":[["$","p",null,{"className":"eyebrow","children":"404 / LOST SIGNAL"}],["$","h1",null,{"children":"这条路径还没有被构建。"}],["$","$L2",null,{"className":"button button-primary","href":"/","children":"回到首页"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0oiuf2jg_cvft.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kBepQtHv975a2Ojev22hz"}
+5:null
